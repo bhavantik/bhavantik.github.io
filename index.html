@@ -41,6 +41,15 @@ body{background:var(--navy);color:var(--white);font-family:'DM Sans',sans-serif;
 /* MAIN */
 .main{margin-left:var(--sw);flex:1;min-height:100vh}
 
+/* TOP-RIGHT QUICK TAB */
+.quick-tab{position:fixed;top:16px;right:16px;z-index:300;background:rgba(7,21,38,.95);border:1px solid rgba(0,212,255,.28);padding:12px 14px;min-width:210px;backdrop-filter:blur(10px)}
+.quick-tab-title{font-family:'DM Mono',monospace;font-size:10px;color:var(--cyan);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:8px}
+.quick-tab .quick-dl{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:9px 10px;background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.22);color:var(--cyan);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.8px;text-transform:uppercase;text-decoration:none;transition:background .2s}
+.quick-tab .quick-dl:hover{background:rgba(0,212,255,.18)}
+.quick-contact{margin-top:9px;display:grid;gap:5px}
+.quick-contact a{font-family:'DM Mono',monospace;font-size:10px;color:var(--gray);text-decoration:none;word-break:break-word}
+.quick-contact a:hover{color:var(--cyan)}
+
 /* SECTIONS */
 section{padding:88px 60px;position:relative}
 section:nth-child(even){background:var(--navy2)}
@@ -179,6 +188,7 @@ footer span{color:var(--cyan)}
   :root{--sw:0px}
   .sidebar{display:none}
   .main{margin-left:0}
+  .quick-tab{top:10px;right:10px;left:10px;min-width:0}
   section,#hero,#contact{padding:68px 24px}
   .ag,.pg,.sg,.edg{grid-template-columns:1fr}
   .achg{grid-template-columns:1fr 1fr}
@@ -187,6 +197,15 @@ footer span{color:var(--cyan)}
 </style>
 </head>
 <body>
+
+<div class="quick-tab">
+  <div class="quick-tab-title">Resume & Contact</div>
+  <a href="Bhavantik_Gondaliya_Resume.pdf" class="quick-dl" download>Download Resume</a>
+  <div class="quick-contact">
+    <a href="mailto:gondaliyabhavantik@gmail.com">gondaliyabhavantik@gmail.com</a>
+    <a href="https://linkedin.com/in/bhavantik-gondaliya" target="_blank">linkedin.com/in/bhavantik-gondaliya</a>
+  </div>
+</div>
 
 <aside class="sidebar">
   <div class="sidebar-logo">
